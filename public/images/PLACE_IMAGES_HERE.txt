@@ -1,0 +1,12 @@
+--- BRANDBUZZ IMAGE ASSETS ---
+
+Place your custom illustration images here to display them automatically on the landing page!
+
+Recommended Image Files:
+1. "hero-beanbags.png"      - Transparency PNG, around 800x600px (Displays in the Hero Section - two characters sitting on beanbags)
+2. "solutions-armchair.png"  - Transparency PNG, around 800x600px (Displays in the Simple Solutions Section - character in orange armchair)
+3. "agency-desk.png"        - Transparency PNG, around 800x600px (Displays in the Our Agency Section - desk with laptop and bar charts)
+
+How it works:
+- The React page has high-fidelity fallback slots. If these files are not present in this folder, the website will automatically display a beautiful modern dashed placeholder box with animated brand icons.
+- As soon as you add these files here, they will instantly load with custom float animations, responsive scaling, and drop-shadows!
